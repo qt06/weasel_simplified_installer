@@ -58,9 +58,6 @@ WizardStyle=modern
 Name: "chinesesimp"; MessagesFile: "ChineseSimplified.isl"
 
 
-[Messages]
-ButtonNext=继续(&N) >
-
 [Tasks]
 Name: use_custom; Description: "使用个性化配置"
 Name: use_custom/default_english_mode; Description: "默认英语输入模式"
